@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #e9d7dc;
+  color: #222;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+
+header {
+  padding: 25px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #8e2de2, #a044ff);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.btn-light {
+  background: #fff;
+  color: #8e2de2;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  padding: 70px 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero img {
+  width: 470px;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+  background: #cfe0f3;
+  padding: 100px 0;
+  position: relative;
+}
+
+.about-grid {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.about img {
+  width: 350px;
+  border-radius: 30px;
+}
+
+.about h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+}
+
+.about ul {
+  margin: 20px 0;
+}
+
+.about li {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* ================= SERVICES ================= */
+
+.services {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+}
+
+.services p {
+  margin-top: 10px;
+  color: #666;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 30px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+/* ================= FEATURES ================= */
+
+.features {
+  padding: 80px 0;
+  display: flex;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* Optional: ensure image scales responsively */
+  max-width: 100%;
+  height: auto;
+}
+
+.feature-grid {
+  display: flex;
+  gap: 25px;
+}
+
+.feature-box {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* ================= CONSULT ================= */
+
+.consult {
+  padding: 100px 0;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.consult img {
+  width: 300px;
+  border-radius: 25px;
+}
+
+/* ================= REGISTER ================= */
+
+.register {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.register h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+}
+
+/* ================= TESTIMONIALS ================= */
+
+.testimonials {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  background: linear-gradient(180deg, #bcd1ea, #9fbfe0);
+  padding: 60px 0;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  margin-bottom: 10px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #222;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .about-grid,
+  .consult {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-grid {
+    flex-direction: column;
+  }
+}
